@@ -4,18 +4,17 @@
     "name": "Nico Ritschel",
     "url": "https://github.com/nicosuave"
   },
-  "description": "Nico Ritschel's skills for agent workflows, context engineering, and primary-source research.",
+  "description": "Nico Ritschel's skills for agent workflows and context engineering.",
   "plugins": [
     {
       "name": "nicosuave-skills",
       "source": "./plugins/nicosuave-skills",
-      "description": "Agent workflow, context engineering, and primary-source research skills.",
+      "description": "Skills for agent workflows and context engineering.",
       "category": "engineering",
       "keywords": [
         "agent-skills",
         "workflow",
-        "context-engineering",
-        "research"
+        "context-engineering"
       ]
     }
   ]
